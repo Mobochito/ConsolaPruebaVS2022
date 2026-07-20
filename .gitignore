@@ -1,0 +1,45 @@
+# Build folders
+bin/
+obj/
+
+# Visual Studio files
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Rider
+.idea/
+
+# Visual Studio Code
+.vscode/
+
+# NuGet
+*.nupkg
+packages/
+.nuget/
+
+# Test results
+TestResults/
+
+# Publish output
+publish/
+
+# Others
+*.log
+*.sqlite
+*.db
+*.DS_Store
+
+# Resharper
+_ReSharper*/
+
+# Rider
+.idea/
+
+# DotCover
+.idea/**/dotCover*/
+
+# Mac
+.DS_Store
